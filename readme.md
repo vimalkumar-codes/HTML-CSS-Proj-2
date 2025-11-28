@@ -10,7 +10,7 @@
 
 ![name](https://img.shields.io/badge/Vimal--Kumar-lightgrey)
 
-## Project 2 [Live Link](https://food-restaurent-homepage.netlify.app/)
+## Project 2 [Live Link](https://2-food-restaurent-homepage.netlify.app/)
 
 - Skills Gained in this project
 
